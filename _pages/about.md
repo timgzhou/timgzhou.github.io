@@ -30,4 +30,3 @@ where I gave [fluffy robots](https://arxiv.org/pdf/2602.07395) heartbeats and ma
 Outside of research, I'm an enthusiastic, albeit mediocre, birdwatcher, and play trumpet in a jazz band.
 
 <!-- > Piragua, piragua, new block of ice, piragua. -- "In The Heights" -->
-
