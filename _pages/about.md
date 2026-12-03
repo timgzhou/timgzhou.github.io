@@ -16,9 +16,10 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-I am a first-year PhD student in Computer Science at UBC,
+I am a second-year PhD student in Computer Science at UBC,
 co-advised by Dr. [Geoff Pleiss](https://geoffpleiss.com/) and
-Dr. [Evan Shelhamer](http://imaginarynumber.net/research/).
+Dr. [Evan Shelhamer](http://imaginarynumber.net/research/),
+supported by the UBC Four Year Fellowship.
 I'm currently a Mitacs Accelerate ML Research Intern at RBC Borealis.
 
 I'm broadly interested in application-driven deep learning research — particularly self-supervised learning, uncertainty quantification, ensemble methods, and most recently multi-modal networks for remote sensing.
@@ -30,4 +31,3 @@ Outside of research, I'm an enthusiastic, albeit mediocre, birdwatcher, and play
 
 <!-- > Piragua, piragua, new block of ice, piragua. -- "In The Heights" -->
 
-**UBC Computer Vision Reading Group (CVRG)**: I organize the weekly CV reading group, which meets every Monday at 2pm. To join the mailing list, email cvrg-l-request@cs.ubc.ca with the word _join_ in the subject or body.
